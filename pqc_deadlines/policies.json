@@ -1,0 +1,37 @@
+{
+  "_note": "Milestones as published by each body. Dates are the end of the stated year unless a day is given. Guidance changes: check the source before relying on a date, and open a pull request when it moves.",
+  "policies": [
+    {"id": "us-cnsa2", "jurisdiction": "us-nss", "name": "NSA CNSA 2.0",
+     "source": "NSA, Announcing the Commercial National Security Algorithm Suite 2.0 and CNSA 2.0 FAQ (updated Dec 2024)",
+     "milestones": [
+       {"category": "software-firmware-signing", "prefer": "2025-12-31", "exclusive": "2030-12-31"},
+       {"category": "web-browser-server-cloud", "prefer": "2025-12-31", "exclusive": "2033-12-31"},
+       {"category": "networking-equipment", "prefer": "2026-12-31", "exclusive": "2030-12-31"},
+       {"category": "operating-system", "prefer": "2027-12-31", "exclusive": "2033-12-31"},
+       {"category": "niche-equipment", "prefer": "2030-12-31", "exclusive": "2033-12-31"},
+       {"category": "custom-legacy", "exclusive": "2033-12-31"},
+       {"category": "*", "exclusive": "2035-12-31"}
+     ]},
+    {"id": "us-nist-ir-8547", "jurisdiction": "us-federal", "name": "NIST IR 8547 transition (initial public draft)",
+     "source": "NIST IR 8547 ipd, Transition to Post-Quantum Cryptography Standards (Nov 2024)",
+     "milestones": [
+       {"category": "*", "applies_to": "quantum-vulnerable-112", "deprecated": "2030-12-31", "disallowed": "2035-12-31"},
+       {"category": "*", "applies_to": "quantum-vulnerable", "disallowed": "2035-12-31"}
+     ]},
+    {"id": "uk-ncsc", "jurisdiction": "uk", "name": "NCSC PQC migration timelines",
+     "source": "UK NCSC, Timelines for migration to post-quantum cryptography (Mar 2025)",
+     "milestones": [
+       {"category": "*", "discovery_and_plan": "2028-12-31", "high_priority_migrated": "2031-12-31", "complete": "2035-12-31"}
+     ]},
+    {"id": "eu-roadmap", "jurisdiction": "eu", "name": "EU Coordinated Implementation Roadmap for PQC",
+     "source": "NIS Cooperation Group, A Coordinated Implementation Roadmap for the Transition to PQC (Jun 2025)",
+     "milestones": [
+       {"category": "*", "first_steps": "2026-12-31", "high_risk_migrated": "2030-12-31", "complete": "2035-12-31"}
+     ]},
+    {"id": "au-asd", "jurisdiction": "au", "name": "ASD Information Security Manual",
+     "source": "Australian Signals Directorate, ISM guidance on post-quantum cryptography (Dec 2024)",
+     "milestones": [
+       {"category": "*", "cease_traditional_asymmetric": "2030-12-31"}
+     ]}
+  ]
+}

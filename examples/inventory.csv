@@ -1,0 +1,6 @@
+name,category,algorithms,jurisdictions,priority,planned_migration
+firmware-signer,software-firmware-signing,ECDSA P-384,us-nss,high,2031-06-30
+public-website,web-browser-server-cloud,ECDHE RSA-2048,"uk,eu",high,2030-06-30
+core-vpn,networking-equipment,RSA-3072 ECDH,"us-nss,au",high,
+hr-portal,*,RSA-2048,us-federal,low,2034-01-01
+new-api,*,ML-KEM-768 ML-DSA-65,"uk,eu",high,
