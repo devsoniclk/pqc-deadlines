@@ -10,6 +10,12 @@ pqc-deadlines gap inventory.csv --fail-on no-plan --json
 
 Inventory columns: `name, category, algorithms, jurisdictions, priority, planned_migration`. Categories follow CNSA 2.0 (for example `software-firmware-signing`, `web-browser-server-cloud`, `networking-equipment`); use `*` otherwise.
 
+## Install
+
+```bash
+pip install "git+https://github.com/devsoniclk/pqc-deadlines.git"
+```
+
 ## Built-in policies
 
 | id | source |
